@@ -5,8 +5,8 @@ compatibility_date = "2026-12-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "banana-business-db"
-database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+database_id = "0e3111b9-4cb4-434f-bd3e-9347a5a4f40a"
 migrations_dir = "../database/migrations"
 
 [vars]
-APP_ORIGIN = "https://YOUR-PAGES-DOMAIN.pages.dev"
+APP_ORIGIN = "*"
