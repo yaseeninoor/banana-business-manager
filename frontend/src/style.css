@@ -8,3 +8,14 @@
 .productform input,.productform select{display:block;width:100%;max-width:100%;min-width:0;}
 .productform .primary{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.45;}
 @media(max-width:600px){.productform{width:100%;min-width:0}.panel{min-width:0;max-width:100%;overflow:hidden}.productform .primary{padding:13px 12px;font-size:14px}}
+
+/* JYK SHOP Tamil invoice layout */
+.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}
+.formgrid label,.invoice-line label,.checkout label{display:grid;gap:7px;color:#617166;font-size:13px;font-weight:700;min-width:0}
+.formgrid input,.formgrid select,.invoice-line input,.invoice-line select,.checkout input{width:100%;min-width:0;border:1px solid #dce6dd;border-radius:10px;padding:12px;background:#fff;color:#203d2b;font:inherit}
+.invoice-lines{border:1px solid #e4ebe4;border-radius:14px;padding:15px;margin:18px 0}
+.line-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.invoice-line{display:grid;grid-template-columns:minmax(0,2fr) minmax(80px,.8fr) minmax(110px,1fr) minmax(110px,.8fr);gap:12px;align-items:end;padding:13px 0;border-top:1px solid #edf1ed}
+.line-total{display:grid;gap:5px;color:#617166;font-size:12px}.line-total b{font-size:15px;color:#173d28}.remove{border:0;background:#fff0ed;color:#a33122;border-radius:7px;padding:5px 8px;font-size:11px}
+.checkout{display:grid;grid-template-columns:1fr auto auto;align-items:end;gap:18px;background:#f7faf7;padding:16px;border-radius:12px}.checkout>div{display:grid;gap:5px}.checkout strong{font-size:22px;color:#173d28}.success-panel{border-color:#b8d8c0;background:#f5fbf6}
+@media(max-width:700px){.formgrid{grid-template-columns:1fr}.invoice-line{grid-template-columns:1fr 1fr}.invoice-line label:first-child{grid-column:1/-1}.line-total{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.checkout{grid-template-columns:1fr}.line-head{align-items:flex-start}.invoice-lines{padding:10px}.pagehead h1{font-size:21px}}
