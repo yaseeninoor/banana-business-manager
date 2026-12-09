@@ -1,4 +1,4 @@
-name = "banana-business-manager-api"
+name = "banana-business-manager"
 main = "src/index.ts"
 compatibility_date = "2026-12-01"
 
