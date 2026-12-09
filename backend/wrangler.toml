@@ -1,0 +1,12 @@
+name = "banana-business-manager-api"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "banana-business-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "../database/migrations"
+
+[vars]
+APP_ORIGIN = "https://YOUR-PAGES-DOMAIN.pages.dev"
